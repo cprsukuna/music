@@ -1,0 +1,6 @@
+pyrogram
+tgcrypto
+python-dotenv
+pillow
+yt-dlp
+pytgcalls
